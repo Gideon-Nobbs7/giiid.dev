@@ -18,8 +18,8 @@ importers:
         specifier: ^13.3.0
         version: 13.5.11
       '@rive-app/canvas':
-        specifier: ^2.55.0
-        version: 2.55.0
+        specifier: ^2.55.1
+        version: 2.55.1
       '@studio-freight/react-lenis':
         specifier: ^0.0.12
         version: 0.0.12(@types/react@18.0.19)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -853,8 +853,8 @@ packages:
   '@polka/url@1.0.0-next.29':
     resolution: {integrity: sha512-wwQAWhWSuHaag8c4q/KN/vCoeOJYshAIvMQwD4GpSb3OiZklFfvAgmj0VCBBImRpuF/aFgIRzllXlVX93Jevww==}
 
-  '@rive-app/canvas@2.55.0':
-    resolution: {integrity: sha512-iadVU3Ch/oGivBGD1aylkPe6QgjPEeT3X0HsYOT/tF8PCsvrEeM4ABBwNyzu40R//xpWq5sqG3Y6CLGclFavrw==}
+  '@rive-app/canvas@2.55.1':
+    resolution: {integrity: sha512-COPV4JYoE41v0t5sYh5b03LqseIFfbqVtCStBQq20oITZQj76JE0/5C2H00XeSsRLHQmq+bSfWIpPb1J8mcKKQ==}
 
   '@rtsao/scc@1.1.0':
     resolution: {integrity: sha512-zt6OdqaDoOnJ1ZYsCYGt9YmWzDXl4vQdKTyJev62gFhRGKdx7mcT54V9KIjg+d2wi9EXsPvAPKe7i7WjfVWB8g==}
@@ -4385,7 +4385,7 @@ snapshots:
 
   '@polka/url@1.0.0-next.29': {}
 
-  '@rive-app/canvas@2.55.0': {}
+  '@rive-app/canvas@2.55.1': {}
 
   '@rtsao/scc@1.1.0': {}
 
